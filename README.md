@@ -24,6 +24,7 @@ A small Windows AutoHotkey v2 utility with a simple settings window for a user-t
 ## Notes and limitations
 - The script only sends ordinary keyboard and mouse input while the Roblox client window is active.
 - Previous-slot tracking observes number-key presses 1–9. If you change slots using another method (for example, clicking the hotbar), the tracked previous slot may not match.
+- Until the first number-key press is detected after launch, the fallback previous slot is 1. Select your current hotbar slot once with its number key before using the macro for reliable restoration.
 - This project does not read or modify Roblox memory, inject code, or interact with game internals.
 - Use only where macros are permitted by the game and platform rules. This is a convenience utility, not a game exploit.
 
