@@ -1,3 +1,6 @@
 settings.ini
 *.exe
 *.log
+app/bin/
+app/obj/
+publish/
