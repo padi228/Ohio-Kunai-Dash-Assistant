@@ -1,8 +1,6 @@
 #Requires AutoHotkey v2.0
 #SingleInstance Force
 #Warn
-Persistent
-
 ; Ohio Kunai Dash Assistant v1.0
 ; Local keyboard/mouse automation. No game memory access or injection.
 
